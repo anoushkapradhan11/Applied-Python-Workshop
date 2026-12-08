@@ -1,0 +1,5 @@
+26e101,Ankita Nayak,90,99,89
+26e102,Jigyansa Bishoi,78,87,86
+26e103,Mira Moharana,99,88,77
+26e104,Sneha khatei,76,75,74
+26e105,Anu Singh,67,68,69
